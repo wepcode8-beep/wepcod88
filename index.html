@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X O game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="start-screen" id="startScreen">
+        <button class="translate-btn" onclick="translateToArabic()">عربي</button>
+        <h2 id="introText">Game Developer from Web Code Channel</h2>
+        <button onclick="startGame()">Continue Playing</button>
+    </div>
+    <div id="gameScreen" style="display: none; width: 100%;">
+        <div class="logo-container">
+            <img src="assets/images/IMG_20250207_140251~2.jpg" alt="logo" class="logo-img" onclick="toggleLogoText()">
+            <span class="logo-text">Web Code</span>
+        </div>
+        <div class="contener">
+            <div class="scrin">
+                <h1>X</h1>
+                <h3>Turn: X</h3>
+            </div>
+        <div class="board">
+            <div onclick="rwe(this.id)" class="squr" id="one1"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one2"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one3"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one4"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one5"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one6"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one7"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one8"></div>
+            <div onclick="rwe(this.id)" class="squr" id="one9"></div>
+        </div>
+        <button onclick="resetGame()">Reset Game</button>
+    </div>
+    <audio id="xWinSound" src="assets/audio/faaah.mp3" preload="auto"></audio>
+    <audio id="oWinSound" src="assets/audio/mt-ytsh.mp3" preload="auto"></audio>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
